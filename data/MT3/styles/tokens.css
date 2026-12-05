@@ -1,0 +1,191 @@
+/* ==========================================================================
+   M3·PARADOXE — Material You 3 Expressive Design Tokens
+   Tonal palettes, 30-style type scale (15 Baseline + 15 Emphasized),
+   expressive shape radii, and spring motion CSS variables.
+   ========================================================================== */
+
+:root {
+  /* --- Font Stacks (Illogical Editorial Paradox) --- */
+  --font-editorial: "Fraunces", "Georgia", "Times New Roman", serif;
+  --font-flex: "Roboto Flex", "Inter", system-ui, -apple-system, sans-serif;
+  --font-quirk: "Bricolage Grotesque", "Space Grotesk", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* --- Default Seed Palette: Obsidienne & Corail Solaire (Dark) --- */
+  --md-sys-color-background: #0d0b10;
+  --md-sys-color-on-background: #f5ede6;
+  --md-sys-color-surface: #0d0b10;
+  --md-sys-color-surface-dim: #09070b;
+  --md-sys-color-surface-container-lowest: #08060a;
+  --md-sys-color-surface-container-low: #15111b;
+  --md-sys-color-surface-container: #1c1624;
+  --md-sys-color-surface-container-high: #261e30;
+  --md-sys-color-surface-container-highest: #32283f;
+
+  --md-sys-color-on-surface: #f5ede6;
+  --md-sys-color-on-surface-variant: #c8bccb;
+  --md-sys-color-outline: #928499;
+  --md-sys-color-outline-variant: rgba(200, 188, 203, 0.16);
+
+  --md-sys-color-primary: #ff9b7d;
+  --md-sys-color-on-primary: #450f03;
+  --md-sys-color-primary-container: #692313;
+  --md-sys-color-on-primary-container: #ffdad0;
+
+  --md-sys-color-secondary: #e7bdb1;
+  --md-sys-color-on-secondary: #3c211a;
+  --md-sys-color-secondary-container: #54362e;
+  --md-sys-color-on-secondary-container: #ffdad0;
+
+  --md-sys-color-tertiary: #d7beff;
+  --md-sys-color-on-tertiary: #371e5b;
+  --md-sys-color-tertiary-container: #4f3574;
+  --md-sys-color-on-tertiary-container: #eddcff;
+
+  --md-sys-color-accent-acid: #e6ff70;
+  --md-sys-color-scrim: rgba(8, 6, 10, 0.72);
+  --md-sys-color-glass: rgba(28, 22, 36, 0.74);
+
+  /* --- Expressive Shape Tokens --- */
+  --md-sys-shape-corner-none: 0px;
+  --md-sys-shape-corner-xs: 8px;
+  --md-sys-shape-corner-sm: 14px;
+  --md-sys-shape-corner-md: 22px;
+  --md-sys-shape-corner-lg: 32px;
+  --md-sys-shape-corner-xl: 44px;
+  --md-sys-shape-corner-full: 9999px;
+
+  /* --- M3 Expressive Motion Curves (Fallback for CSS transitions) --- */
+  --md-sys-motion-spatial-expressive: cubic-bezier(0.38, 1.38, 0.36, 1);
+  --md-sys-motion-spatial-standard: cubic-bezier(0.2, 0, 0, 1);
+  --md-sys-motion-effects-default: cubic-bezier(0.25, 0.85, 0.35, 1);
+
+  /* --- Fluid Layout & Spacing --- */
+  --container-max: 1360px;
+  --gutter: clamp(18px, 3.5vw, 48px);
+  --section-gap: clamp(72px, 11vw, 150px);
+
+  /* --- Paradox Mode Multipliers (JS updates --expressive-factor 0..1) --- */
+  --expressive-factor: 1;
+  --hero-tilt: -2deg;
+}
+
+/* Theme Preset: Ivoire & Figue Velours (Light Luxury Editorial) */
+[data-theme="ivory-fig"] {
+  --md-sys-color-background: #faf4ec;
+  --md-sys-color-on-background: #1d1419;
+  --md-sys-color-surface: #faf4ec;
+  --md-sys-color-surface-dim: #efe6da;
+  --md-sys-color-surface-container-lowest: #ffffff;
+  --md-sys-color-surface-container-low: #f4ece1;
+  --md-sys-color-surface-container: #ece1d3;
+  --md-sys-color-surface-container-high: #e3d5c5;
+  --md-sys-color-surface-container-highest: #d8c8b6;
+
+  --md-sys-color-on-surface: #1d1419;
+  --md-sys-color-on-surface-variant: #574850;
+  --md-sys-color-outline: #85737d;
+  --md-sys-color-outline-variant: rgba(29, 20, 25, 0.14);
+
+  --md-sys-color-primary: #821d4d;
+  --md-sys-color-on-primary: #ffffff;
+  --md-sys-color-primary-container: #ffd8e6;
+  --md-sys-color-on-primary-container: #38001c;
+
+  --md-sys-color-secondary: #684f58;
+  --md-sys-color-on-secondary: #ffffff;
+  --md-sys-color-secondary-container: #f2dae2;
+  --md-sys-color-on-secondary-container: #27151c;
+
+  --md-sys-color-tertiary: #285c39;
+  --md-sys-color-on-tertiary: #ffffff;
+  --md-sys-color-tertiary-container: #b9f0c7;
+  --md-sys-color-on-tertiary-container: #04210f;
+
+  --md-sys-color-accent-acid: #c84b18;
+  --md-sys-color-scrim: rgba(29, 20, 25, 0.32);
+  --md-sys-color-glass: rgba(244, 236, 225, 0.8);
+}
+
+/* Theme Preset: Émeraude & Soufre (Acid Botanical Dark) */
+[data-theme="emerald-acid"] {
+  --md-sys-color-background: #07110d;
+  --md-sys-color-on-background: #eaf4ee;
+  --md-sys-color-surface: #07110d;
+  --md-sys-color-surface-dim: #040b08;
+  --md-sys-color-surface-container-lowest: #040907;
+  --md-sys-color-surface-container-low: #0e1c16;
+  --md-sys-color-surface-container: #13251d;
+  --md-sys-color-surface-container-high: #1a3227;
+  --md-sys-color-surface-container-highest: #234133;
+
+  --md-sys-color-on-surface: #eaf4ee;
+  --md-sys-color-on-surface-variant: #b3cabe;
+  --md-sys-color-outline: #799487;
+  --md-sys-color-outline-variant: rgba(179, 202, 190, 0.16);
+
+  --md-sys-color-primary: #c8ff5c;
+  --md-sys-color-on-primary: #1a2d00;
+  --md-sys-color-primary-container: #2e4c00;
+  --md-sys-color-on-primary-container: #dcff96;
+
+  --md-sys-color-secondary: #9fd4ba;
+  --md-sys-color-on-secondary: #083321;
+  --md-sys-color-secondary-container: #1b4b36;
+  --md-sys-color-on-secondary-container: #bef4d9;
+
+  --md-sys-color-tertiary: #ffa6f0;
+  --md-sys-color-on-tertiary: #4c0944;
+  --md-sys-color-tertiary-container: #6b225f;
+  --md-sys-color-on-tertiary-container: #ffd8f6;
+
+  --md-sys-color-accent-acid: #ffdf5e;
+  --md-sys-color-scrim: rgba(4, 9, 7, 0.72);
+  --md-sys-color-glass: rgba(19, 37, 29, 0.78);
+}
+
+/* Theme Preset: Cobalt & Aurore (Google I/O Electric) */
+[data-theme="cobalt-aurora"] {
+  --md-sys-color-background: #080d1c;
+  --md-sys-color-on-background: #ecf1ff;
+  --md-sys-color-surface: #080d1c;
+  --md-sys-color-surface-dim: #050812;
+  --md-sys-color-surface-container-lowest: #040710;
+  --md-sys-color-surface-container-low: #10172e;
+  --md-sys-color-surface-container: #17203d;
+  --md-sys-color-surface-container-high: #1f2b50;
+  --md-sys-color-surface-container-highest: #293866;
+
+  --md-sys-color-on-surface: #ecf1ff;
+  --md-sys-color-on-surface-variant: #b8c4e6;
+  --md-sys-color-outline: #7c8bb5;
+  --md-sys-color-outline-variant: rgba(184, 196, 230, 0.16);
+
+  --md-sys-color-primary: #8fb8ff;
+  --md-sys-color-on-primary: #00275e;
+  --md-sys-color-primary-container: #154087;
+  --md-sys-color-on-primary-container: #d8e5ff;
+
+  --md-sys-color-secondary: #bcc7e6;
+  --md-sys-color-on-secondary: #1e2944;
+  --md-sys-color-secondary-container: #354160;
+  --md-sys-color-on-secondary-container: #dce4ff;
+
+  --md-sys-color-tertiary: #ffcb6b;
+  --md-sys-color-on-tertiary: #402800;
+  --md-sys-color-tertiary-container: #5f3d00;
+  --md-sys-color-on-tertiary-container: #ffdfa8;
+
+  --md-sys-color-accent-acid: #78ffcb;
+  --md-sys-color-scrim: rgba(4, 7, 16, 0.72);
+  --md-sys-color-glass: rgba(23, 32, 61, 0.78);
+}
+
+/* Smooth Effect-Token transition on theme & color properties (Zero Spatial Overshoot) */
+body,
+.surface-reactive {
+  transition:
+    background-color 420ms var(--md-sys-motion-effects-default),
+    color 380ms var(--md-sys-motion-effects-default),
+    border-color 380ms var(--md-sys-motion-effects-default);
+}

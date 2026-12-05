@@ -1,0 +1,722 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="M3·PARADOXE — Manifeste interactif et laboratoire typographique dédié à Material You 3 Expressive de Google : typographie variable paradoxale, physique de ressorts, 35 formes morphables et couleur dynamique."
+  />
+  <title>M3·PARADOXE — L’Idée Originelle de Material You 3 Expressive</title>
+
+  <!-- Variable Fonts: Fraunces (WONK/SOFT), Roboto Flex (Google M3E), Bricolage Grotesque & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,100..900,0..100,0..1;1,9..144,100..900,0..100,0..1&display=swap"
+    rel="stylesheet"
+  />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Roboto+Flex:GRAD,opsz,slnt,wdth,wght@-200..150,8..144,-10..0,25..151,100..1000&display=swap"
+    rel="stylesheet"
+  />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,200..800&display=swap"
+    rel="stylesheet"
+  />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <script>
+    if (location.protocol !== "file:" && !/\/$/.test(location.pathname) && !/\.[^/]+$/.test(location.pathname)) {
+      history.replaceState(null, "", location.pathname + "/" + location.search + location.hash);
+    }
+  </script>
+  <link rel="stylesheet" href="styles/tokens.css" />
+  <link rel="stylesheet" href="styles/main.css" />
+</head>
+<body>
+  <!-- Ambient Dynamic Tonal Background -->
+  <div class="ambient-field" aria-hidden="true">
+    <div class="ambient-orb ambient-orb--primary"></div>
+    <div class="ambient-orb ambient-orb--tertiary"></div>
+    <div class="ambient-grid"></div>
+  </div>
+
+  <!-- Custom Tactile Spring Cursor (Fine pointer only) -->
+  <div id="expressive-cursor" class="expressive-cursor" aria-hidden="true"></div>
+
+  <div class="page-shell">
+    <!-- Top Floating Expressive Dock -->
+    <div class="top-dock-wrap">
+      <header class="top-dock">
+        <a href="#top" class="brand-mark" aria-label="Accueil M3 Paradoxe">
+          <span class="brand-shape-badge">
+            <svg viewBox="0 0 100 100" aria-hidden="true">
+              <path id="brand-morph-path" fill="currentColor" d="" />
+            </svg>
+          </span>
+          <span class="brand-wordmark">
+            M3·Paradoxe <span>Expressive</span>
+          </span>
+        </a>
+
+        <nav class="dock-nav" aria-label="Navigation principale">
+          <a href="#paradoxe" class="dock-link">Le Paradoxe</a>
+          <a href="#fonderie" class="dock-link">Typographie</a>
+          <a href="#ressorts" class="dock-link">Ressorts</a>
+          <a href="#formes" class="dock-link">35 Formes</a>
+          <a href="#couleur" class="dock-link">Material You</a>
+        </nav>
+
+        <div class="dock-controls">
+          <div class="theme-swatches" role="group" aria-label="Palettes Material You">
+            <button
+              type="button"
+              class="swatch-btn swatch-btn--obsidian"
+              data-theme-preset="obsidian-coral"
+              aria-pressed="true"
+              title="Obsidienne & Corail"
+            ></button>
+            <button
+              type="button"
+              class="swatch-btn swatch-btn--ivory"
+              data-theme-preset="ivory-fig"
+              aria-pressed="false"
+              title="Ivoire & Figue (Clair)"
+            ></button>
+            <button
+              type="button"
+              class="swatch-btn swatch-btn--emerald"
+              data-theme-preset="emerald-acid"
+              aria-pressed="false"
+              title="Émeraude & Soufre"
+            ></button>
+            <button
+              type="button"
+              class="swatch-btn swatch-btn--cobalt"
+              data-theme-preset="cobalt-aurora"
+              aria-pressed="false"
+              title="Cobalt & Aurore"
+            ></button>
+          </div>
+
+          <button
+            type="button"
+            id="paradox-mode-toggle"
+            class="paradox-toggle"
+            aria-pressed="true"
+            title="Basculer entre le dogme minimaliste froid et Material 3 Expressive"
+          >
+            <span class="paradox-dot"></span>
+            <span id="paradox-mode-label">PARADOXE M3E ACTIF</span>
+          </button>
+        </div>
+      </header>
+    </div>
+
+    <!-- HERO SECTION -->
+    <main id="top">
+      <section class="hero container">
+        <div class="hero-eyebrow-row">
+          <div class="expressive-pill-tag">
+            <span>Édition Manifeste</span>
+            <strong>Material You 3 Expressive · Google</strong>
+          </div>
+
+          <div class="hero-telemetry" aria-live="polite">
+            <span>wght <b id="tel-wght">780</b></span>
+            <span>wdth <b id="tel-wdth">132</b></span>
+            <span>SOFT <b id="tel-soft">90</b></span>
+            <span>WONK <b id="tel-wonk">1.00</b></span>
+          </div>
+        </div>
+
+        <div id="hero-monument" class="hero-monument">
+          <h1 class="hero-title">
+            <span class="hero-line">
+              <span class="paradox-word" aria-label="RENDRE">
+                <span class="kinetic-glyph kinetic-glyph--flex" data-voice="flex">R</span>
+                <span class="kinetic-glyph kinetic-glyph--flex" data-voice="flex">E</span>
+                <span class="kinetic-glyph kinetic-glyph--condensed" data-voice="condensed">N</span>
+                <span class="kinetic-glyph kinetic-glyph--flex" data-voice="flex">D</span>
+                <span class="kinetic-glyph kinetic-glyph--flex" data-voice="flex">R</span>
+                <span class="kinetic-glyph kinetic-glyph--serif voice-editorial" data-voice="serif">e</span>
+              </span>
+              <span class="paradox-word" aria-label="l'interface">
+                <span class="kinetic-glyph kinetic-glyph--serif voice-editorial" data-voice="serif">l’</span>
+                <span class="kinetic-glyph kinetic-glyph--serif voice-editorial" data-voice="serif">i</span>
+                <span class="kinetic-glyph kinetic-glyph--serif voice-editorial" data-voice="serif">n</span>
+                <span class="kinetic-glyph kinetic-glyph--serif voice-editorial" data-voice="serif">t</span>
+                <span class="kinetic-glyph kinetic-glyph--serif voice-editorial" data-voice="serif">e</span>
+                <span class="kinetic-glyph kinetic-glyph--serif voice-editorial" data-voice="serif">r</span>
+                <span class="kinetic-glyph kinetic-glyph--serif voice-editorial" data-voice="serif">f</span>
+                <span class="kinetic-glyph kinetic-glyph--serif voice-editorial" data-voice="serif">a</span>
+                <span class="kinetic-glyph kinetic-glyph--serif voice-editorial" data-voice="serif">c</span>
+                <span class="kinetic-glyph kinetic-glyph--serif voice-editorial" data-voice="serif">e</span>
+              </span>
+              <button
+                type="button"
+                id="hero-inline-shape"
+                class="hero-inline-shape"
+                title="Cliquer pour morpher la forme Material"
+                aria-label="Forme interactive Material 3 Expressive"
+                style="background:none;border:none;padding:0;"
+              >
+                <svg viewBox="0 0 100 100">
+                  <path id="hero-inline-shape-path" fill="currentColor" d="" />
+                </svg>
+              </button>
+            </span>
+
+            <span class="hero-line hero-line--offset">
+              <span class="paradox-word" aria-label="ILLOGIQUEMENT">
+                <span class="kinetic-glyph kinetic-glyph--condensed" data-voice="condensed">I</span>
+                <span class="kinetic-glyph kinetic-glyph--serif voice-editorial" data-voice="serif">l</span>
+                <span class="kinetic-glyph kinetic-glyph--flex voice-elastic" data-voice="flex">L</span>
+                <span class="kinetic-glyph kinetic-glyph--serif voice-editorial" data-voice="serif">o</span>
+                <span class="kinetic-glyph kinetic-glyph--flex voice-elastic" data-voice="flex">G</span>
+                <span class="kinetic-glyph kinetic-glyph--condensed" data-voice="condensed">I</span>
+                <span class="kinetic-glyph kinetic-glyph--serif voice-editorial" data-voice="serif">q</span>
+                <span class="kinetic-glyph kinetic-glyph--flex voice-elastic" data-voice="flex">U</span>
+                <span class="kinetic-glyph kinetic-glyph--serif voice-editorial" data-voice="serif">e</span>
+                <span class="kinetic-glyph kinetic-glyph--flex voice-elastic" data-voice="flex">M</span>
+                <span class="kinetic-glyph kinetic-glyph--condensed" data-voice="condensed">E</span>
+                <span class="kinetic-glyph kinetic-glyph--serif voice-editorial" data-voice="serif">n</span>
+                <span class="kinetic-glyph kinetic-glyph--flex voice-elastic" data-voice="flex">T</span>
+              </span>
+              <span class="voice-quirk">
+                <span class="kinetic-glyph" data-voice="quirk">humaine.</span>
+              </span>
+            </span>
+          </h1>
+        </div>
+
+        <div class="hero-grid">
+          <article class="hero-manifesto" data-reveal>
+            <p class="manifesto-lead">
+              Pendant dix ans, la logique froide a transformé nos écrans en couloirs aseptisés : des
+              grilles muettes, des rectangles dociles, aucune vibration.
+              <em>Material You 3 Expressive renverse ce dogme.</em>
+            </p>
+            <p class="manifesto-body">
+              À travers 46 études mondiales et plus de 18 000 participants, Google a prouvé un
+              paradoxe fascinant : ce qui paraît « illogique » face au minimalisme pur — une lettre
+              qui s’étire sous le doigt, un bouton qui se déforme par ressort, une géométrie
+              festonnée imprévue — guide l’œil humain jusqu’à quatre fois plus vite tout en créant
+              un attachement immédiat. Passez votre curseur sur le titre ci-dessus pour réveiller
+              les axes variables.
+            </p>
+
+            <div class="hero-actions">
+              <div class="m3-split-btn">
+                <a href="#fonderie" class="m3-split-main">
+                  Explorer la Police Paradoxe
+                </a>
+                <button
+                  type="button"
+                  id="pulse-next-btn"
+                  class="m3-split-wing"
+                  title="Impulser la typographie"
+                  aria-label="Changer l'état typographique"
+                >
+                  ✦
+                </button>
+              </div>
+
+              <a href="#formes" class="m3-tonal-btn">
+                Voir les 35 Formes M3E
+              </a>
+            </div>
+          </article>
+
+          <!-- Live Typographic Pulse Specimen -->
+          <aside class="hero-pulse-card" data-reveal>
+            <div class="pulse-header">
+              <span class="pulse-kicker">Pouls Variable · Roboto Flex</span>
+              <span style="font-family: var(--font-mono); font-size: 0.72rem; color: var(--md-sys-color-on-surface-variant);">
+                Cliquer pour pulser
+              </span>
+            </div>
+
+            <div class="pulse-specimen-stage" role="button" tabindex="0" aria-label="Spécimen typographique interactif">
+              <div id="pulse-specimen-word" class="pulse-specimen-word">PARADOXE</div>
+              <div id="pulse-specimen-sub" class="pulse-specimen-sub">Tension large · Spatial Overshoot</div>
+            </div>
+
+            <div class="pulse-axes-grid">
+              <div class="axis-pill">
+                <div class="axis-pill-top"><span>Poids (wght)</span><strong id="pulse-val-wght">880</strong></div>
+                <div class="axis-bar"><i id="pulse-bar-wght"></i></div>
+              </div>
+              <div class="axis-pill">
+                <div class="axis-pill-top"><span>Chasse (wdth)</span><strong id="pulse-val-wdth">146%</strong></div>
+                <div class="axis-bar"><i id="pulse-bar-wdth"></i></div>
+              </div>
+              <div class="axis-pill">
+                <div class="axis-pill-top"><span>Pente (slnt)</span><strong id="pulse-val-slnt">-8.0°</strong></div>
+                <div class="axis-bar"><i id="pulse-bar-slnt"></i></div>
+              </div>
+              <div class="axis-pill">
+                <div class="axis-pill-top"><span>Grade (GRAD)</span><strong id="pulse-val-grad">70</strong></div>
+                <div class="axis-bar"><i id="pulse-bar-grad"></i></div>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <!-- SECTION I — LE PARADOXE GOOGLE (RESEARCH & COMPARATOR) -->
+      <section id="paradoxe" class="section container">
+        <div class="section-header" data-reveal>
+          <div>
+            <div class="section-index">01 · La Thèse Originelle</div>
+            <h2 class="section-title">
+              Pourquoi <span class="accent-flex">L’ILLOGISME</span> devient la meilleure ergonomie.
+            </h2>
+          </div>
+          <p class="section-intro">
+            L’idée fondatrice de Google n’était pas de « faire joli ». C’était de réconcilier
+            l’utilitaire et l’affect : la hiérarchie émotionnelle permet au cerveau de repérer les
+            commandes essentielles instantanément, sans fatigue cognitive.
+          </p>
+        </div>
+
+        <div class="research-metrics-strip" data-reveal>
+          <article class="metric-card metric-card--featured">
+            <div class="metric-number">4×</div>
+            <div class="metric-label">
+              Plus rapide pour localiser l’action principale lorsqu’une interface ose le
+              contraste tonal, les formes asymétriques et les échelles typographiques marquées.
+            </div>
+          </article>
+          <article class="metric-card">
+            <div class="metric-number">46</div>
+            <div class="metric-label">
+              Études UX dédiées menées sur trois ans auprès de plus de 18 000 participants à travers
+              le monde pour valider chaque nuance d’expression.
+            </div>
+          </article>
+          <article class="metric-card">
+            <div class="metric-number">87%</div>
+            <div class="metric-label">
+              Des 18–24 ans préfèrent une interface expressive, chaleureuse et vibrante à une
+              grille neutre et interchangeable.
+            </div>
+          </article>
+        </div>
+
+        <div class="comparator-shell" data-reveal>
+          <div class="comparator-toolbar">
+            <div class="comparator-slider-wrap">
+              <label for="comp-slider" class="comparator-slider-label">Dogme Plat</label>
+              <input id="comp-slider" class="m3-range" type="range" min="0" max="100" value="100" />
+              <span id="comp-pct-label" class="comparator-slider-label" style="color: var(--md-sys-color-primary);">
+                100% Expressif
+              </span>
+            </div>
+            <div style="font-family: var(--font-mono); font-size: 0.76rem; color: var(--md-sys-color-on-surface-variant);">
+              Glisser pour comparer stérilité vs intention émotionnelle
+            </div>
+          </div>
+
+          <div id="comparator-stage" class="comparator-stage">
+            <div class="mock-device">
+              <div class="mock-card-header">
+                <span id="comp-mock-badge" class="mock-badge">M3 EXPRESSIVE · ACTIF</span>
+                <span style="font-family: var(--font-mono); font-size: 0.72rem; opacity: 0.7;">09:41</span>
+              </div>
+              <h3 class="mock-headline">
+                L’attention ne se mendie pas dans un rectangle gris.
+              </h3>
+              <p style="margin: 0; font-size: 0.94rem; color: var(--md-sys-color-on-surface-variant);">
+                Observez comment le rayon des conteneurs, l’axe WONK des sérifs et la densité du
+                bouton principal orientent le regard sans effort conscient.
+              </p>
+              <div class="mock-actions">
+                <button type="button" id="comp-mock-cta" class="mock-cta">Ressentir l'action →</button>
+              </div>
+            </div>
+
+            <div class="comparator-analysis">
+              <div class="analysis-row">
+                <h4 id="comp-speed-metric">Détection visuelle : 4.0× plus rapide</h4>
+                <p>
+                  L’augmentation du contraste typographique (Emphasized Type) et la différenciation
+                  des conteneurs réduisent le temps de balayage oculaire.
+                </p>
+              </div>
+              <div class="analysis-row" style="border-left-color: var(--md-sys-color-tertiary);">
+                <h4 id="comp-emotion-metric">Résonance émotionnelle (18–24 ans) : 87%</h4>
+                <p>
+                  L’utilisateur ne perçoit plus l’outil comme un formulaire bureaucratique, mais
+                  comme une matière vivante et complice.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION II — FONDERIE CINÉTIQUE (UNIQUE ILLOGICAL CLASSY FONT) -->
+      <section id="fonderie" class="section container">
+        <div class="section-header" data-reveal>
+          <div>
+            <div class="section-index">02 · Fonderie M3·PARADOXE</div>
+            <h2 class="section-title">
+              Une typographie <span class="accent-flex">CLASSIQUE</span> mais délibérément
+              illogique.
+            </h2>
+          </div>
+          <p class="section-intro">
+            Pour incarner la vision de Google, nous avons composé un système hybride : la noblesse
+            éditoriale de <em>Fraunces</em> (axes <code>WONK</code> &amp; <code>SOFT</code>) percute
+            l’élasticité industrielle de <em>Roboto Flex</em> et l’espièglerie architecturale de
+            <em>Bricolage Grotesque</em>.
+          </p>
+        </div>
+
+        <div class="foundry-layout" data-reveal>
+          <div class="foundry-stage-card">
+            <div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px; align-items: center;">
+              <div class="foundry-presets" role="group" aria-label="Modes typographiques">
+                <button type="button" class="chip-btn is-active" data-foundry-mode="paradox">
+                  Paradoxe Éditorial
+                </button>
+                <button type="button" class="chip-btn" data-foundry-mode="elastic">
+                  Élasticité Google
+                </button>
+                <button type="button" class="chip-btn" data-foundry-mode="softwonk">
+                  Calligraphie WONK
+                </button>
+                <button type="button" class="chip-btn" data-foundry-mode="quirk">
+                  Tension Brutaliste
+                </button>
+              </div>
+
+              <button type="button" id="foundry-kick-btn" class="chip-btn">
+                ✦ Impulsion Ressort
+              </button>
+            </div>
+
+            <div class="foundry-canvas">
+              <div id="foundry-output" class="foundry-output"></div>
+            </div>
+
+            <div class="foundry-input-row">
+              <input
+                id="foundry-text-input"
+                class="foundry-input"
+                type="text"
+                maxlength="72"
+                aria-label="Texte personnalisé dans la fonderie"
+                placeholder="Tapez votre manifeste..."
+              />
+            </div>
+
+            <div id="foundry-phrase-presets" class="foundry-presets" aria-label="Phrases manifestes"></div>
+          </div>
+
+          <aside class="foundry-controls-card">
+            <div style="font-family: var(--font-mono); font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--md-sys-color-primary);">
+              Axes Variables en Temps Réel
+            </div>
+
+            <div class="control-group">
+              <div class="control-head"><span>Graisse (wght)</span><strong id="val-axis-wght">620</strong></div>
+              <input id="axis-wght" class="m3-range" type="range" min="150" max="950" value="620" />
+            </div>
+
+            <div class="control-group">
+              <div class="control-head"><span>Chasse (wdth)</span><strong id="val-axis-wdth">115%</strong></div>
+              <input id="axis-wdth" class="m3-range" type="range" min="45" max="150" value="115" />
+            </div>
+
+            <div class="control-group">
+              <div class="control-head"><span>Liquidité des Sérifs (SOFT)</span><strong id="val-axis-soft">85</strong></div>
+              <input id="axis-soft" class="m3-range" type="range" min="0" max="100" value="85" />
+            </div>
+
+            <div class="control-group">
+              <div class="control-head"><span>Excentricité (WONK)</span><strong id="val-axis-wonk">1 (Activé)</strong></div>
+              <input id="axis-wonk" class="m3-range" type="range" min="0" max="1" step="1" value="1" />
+            </div>
+
+            <div class="control-group">
+              <div class="control-head"><span>Inertie (slnt)</span><strong id="val-axis-slnt">-4.0°</strong></div>
+              <input id="axis-slnt" class="m3-range" type="range" min="-10" max="0" step="0.5" value="-4" />
+            </div>
+          </aside>
+        </div>
+
+        <!-- 30-Style Type Scale Matrix -->
+        <div class="scale-30-wrap" data-reveal>
+          <div class="scale-30-head">
+            <div>
+              <h3 style="margin: 0 0 4px; font-family: var(--font-editorial); font-variation-settings: 'wght' 600, 'WONK' 1, 'opsz' 36; font-size: 1.65rem;">
+                L’Échelle à 30 Styles : 15 Baseline + 15 Emphasized
+              </h3>
+              <p style="margin: 0; font-size: 0.92rem; color: var(--md-sys-color-on-surface-variant);">
+                Material 3 Expressive double l’échelle typographique classique pour offrir une voix éditoriale directe à chaque rôle d’interface.
+              </p>
+            </div>
+            <div class="foundry-presets">
+              <button type="button" class="chip-btn is-active" data-scale-view="both">Comparaison (30)</button>
+              <button type="button" class="chip-btn" data-scale-view="baseline">15 Baseline</button>
+              <button type="button" class="chip-btn" data-scale-view="emphasized">15 Emphasized</button>
+            </div>
+          </div>
+
+          <div id="scale-30-grid" class="scale-grid"></div>
+        </div>
+      </section>
+
+      <!-- SECTION III — LA PHYSIQUE DU RESSORT (SPATIAL VS EFFECTS) -->
+      <section id="ressorts" class="section container">
+        <div class="section-header" data-reveal>
+          <div>
+            <div class="section-index">03 · MotionScheme</div>
+            <h2 class="section-title">
+              Adieu les millisecondes rigides. Place aux <span class="accent-flex">RESSORTS</span>.
+            </h2>
+          </div>
+          <p class="section-intro">
+            Google abandonne les courbes figées au profit de ressorts physiques interruptibles :
+            les jetons <strong>Spatial</strong> autorisent un rebond naturel sur la position ou la
+            forme, tandis que les jetons <strong>Effects</strong> amortissent net couleur et opacité.
+          </p>
+        </div>
+
+        <div class="spring-lab-grid" data-reveal>
+          <div class="spring-arena-card">
+            <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px;">
+              <div class="foundry-presets">
+                <button type="button" class="chip-btn is-active" data-spring-preset="exp-spatial">
+                  Expressive Spatial
+                </button>
+                <button type="button" class="chip-btn" data-spring-preset="exp-slow">
+                  Spatial Lent
+                </button>
+                <button type="button" class="chip-btn" data-spring-preset="std-spatial">
+                  Standard Spatial
+                </button>
+                <button type="button" class="chip-btn" data-spring-preset="effects">
+                  Effects (Amorti 1.0)
+                </button>
+              </div>
+              <button type="button" id="spring-interrupt-btn" class="chip-btn">
+                ⚡ Perturber en vol
+              </button>
+            </div>
+
+            <div id="spring-arena" class="spring-arena">
+              <canvas id="spring-waveform-canvas" class="spring-waveform-canvas"></canvas>
+              <div class="spring-target-crosshair" aria-hidden="true"></div>
+              <div id="spring-puck" class="spring-puck">
+                <svg viewBox="0 0 100 100" aria-hidden="true">
+                  <path id="spring-puck-path" fill="currentColor" d="" />
+                </svg>
+                <span>Tirer</span>
+              </div>
+              <div class="spring-hint">Attrapez &amp; relâchez la forme · La courbe trace la réponse impulsionnelle</div>
+            </div>
+          </div>
+
+          <aside class="spring-controls-panel">
+            <div style="font-family: var(--font-mono); font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--md-sys-color-primary);">
+              Paramètres de l’Oscillateur
+            </div>
+
+            <div class="control-group">
+              <div class="control-head"><span>Raideur (Stiffness k)</span><strong id="val-spring-stiffness">680</strong></div>
+              <input id="spring-stiffness" class="m3-range" type="range" min="140" max="2200" step="20" value="680" />
+            </div>
+
+            <div class="control-group">
+              <div class="control-head"><span>Amortissement (Damping ζ)</span><strong id="val-spring-damping">0.62</strong></div>
+              <input id="spring-damping" class="m3-range" type="range" min="0.28" max="1.1" step="0.02" value="0.62" />
+            </div>
+
+            <div class="analysis-row">
+              <h4>Spatial vs Effects</h4>
+              <p>
+                Avec <code>ζ &lt; 1</code>, un élément qui se déplace ou change de taille dépasse
+                brièvement sa cible avant de s’ancrer : il possède une masse tangible. À l’inverse,
+                <code>ζ = 1.0</code> interdit à une couleur de clignoter au-delà de sa teinte finale.
+              </p>
+            </div>
+
+            <div class="analysis-row" style="border-left-color: var(--md-sys-color-tertiary);">
+              <h4>Interruptibilité Continue</h4>
+              <p>
+                Cliquez sur <em>Perturber en vol</em> pendant le retour : la vélocité existante
+                s’additionne sans jamais remettre le mouvement à zéro.
+              </p>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <!-- SECTION IV — LES 35 FORMES & MORPHING -->
+      <section id="formes" class="section container">
+        <div class="section-header" data-reveal>
+          <div>
+            <div class="section-index">04 · MaterialShapes</div>
+            <h2 class="section-title">
+              35 géométries vivantes qui <span class="accent-flex">MORPHENT</span> sans couture.
+            </h2>
+          </div>
+          <p class="section-intro">
+            Finie la dictature du carré aux coins arrondis. Material 3 Expressive déploie 35
+            silhouettes normalisées capables de muter l’une vers l’autre sous l’effet d’un ressort.
+          </p>
+        </div>
+
+        <div class="shapes-showcase-grid" data-reveal>
+          <div class="shape-morph-stage">
+            <div style="display: flex; width: 100%; justify-content: space-between; align-items: center;">
+              <span class="pulse-kicker">Morphing Temps Réel</span>
+              <button type="button" id="shapes-autocycle-btn" class="chip-btn">
+                Séquence Chargeur M3
+              </button>
+            </div>
+
+            <div id="morph-svg-wrap" class="morph-svg-wrap" title="Cliquer pour passer à la forme suivante">
+              <svg viewBox="0 0 100 100" aria-hidden="true">
+                <path id="morph-main-path" fill="currentColor" d="" />
+              </svg>
+            </div>
+
+            <div>
+              <h3 id="morph-shape-title" class="morph-label-title">Éclat Doux (SoftBurst)</h3>
+              <p id="morph-shape-desc" style="margin: 8px 0 0; font-size: 0.94rem; color: var(--md-sys-color-on-surface-variant);">
+                Étoile à 10 pointes organiques — signature des badges M3 Expressive.
+              </p>
+            </div>
+          </div>
+
+          <div class="shape-catalog-card">
+            <div style="display: flex; justify-content: space-between; align-items: center;">
+              <span class="pulse-kicker">Catalogue Complet · 35 Formes</span>
+              <span style="font-family: var(--font-mono); font-size: 0.72rem; color: var(--md-sys-color-on-surface-variant);">
+                128 sommets normalisés
+              </span>
+            </div>
+            <div id="shapes-grid" class="shapes-grid"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION V — COMPOSANTS & COULEUR DYNAMIQUE MATERIAL YOU -->
+      <section id="couleur" class="section container">
+        <div class="section-header" data-reveal>
+          <div>
+            <div class="section-index">05 · Material You Tonal Engine</div>
+            <h2 class="section-title">
+              La couleur qui <span class="accent-flex">CONTAMINE</span> toute l’architecture.
+            </h2>
+          </div>
+          <p class="section-intro">
+            Le « MY » de Material You s’épanouit ici dans des contrastes assumés : groupes de boutons
+            connectés qui déforment leurs voisins et palette générée à la volée depuis une teinte mère.
+          </p>
+        </div>
+
+        <div class="bento-expressive" data-reveal>
+          <article class="bento-item bento-span-7">
+            <span class="pulse-kicker">Groupe de Boutons Connectés</span>
+            <h3 style="margin: 0; font-family: var(--font-editorial); font-variation-settings: 'wght' 540, 'WONK' 1, 'opsz' 32; font-size: 1.55rem;">
+              Chaque pression modifie le rayon de ses voisins
+            </h3>
+            <p style="margin: 0; font-size: 0.94rem; color: var(--md-sys-color-on-surface-variant);">
+              Dans Material 3 Expressive, un bouton actif s’arrondit pleinement et s’élargit par
+              ressort, repoussant la géométrie adjacente.
+            </p>
+            <div class="connected-btn-group" role="group" aria-label="Sélecteur de rythme expressif">
+              <button type="button" class="connected-btn is-active" data-conn-btn>Éditorial</button>
+              <button type="button" class="connected-btn" data-conn-btn>Élastique</button>
+              <button type="button" class="connected-btn" data-conn-btn>Organique</button>
+              <button type="button" class="connected-btn" data-conn-btn>Radical</button>
+            </div>
+            <div id="connected-readout" style="font-family: var(--font-mono); font-size: 0.78rem; color: var(--md-sys-color-primary);">
+              État actif : Éditorial — rayons voisins déformés par ressort.
+            </div>
+          </article>
+
+          <article class="bento-item bento-span-5" style="background: var(--md-sys-color-tertiary-container); color: var(--md-sys-color-on-tertiary-container); border-color: transparent;">
+            <span class="pulse-kicker" style="color: inherit; opacity: 0.8;">Principe d’Asymétrie</span>
+            <h3 style="margin: 0; font-family: var(--font-editorial); font-style: italic; font-variation-settings: 'wght' 640, 'SOFT' 100, 'WONK' 1, 'opsz' 48; font-size: 1.9rem; line-height: 1.08;">
+              « Un design mémorable préfère une imperfection sincère à une symétrie morte. »
+            </h3>
+            <p style="margin: auto 0 0; font-size: 0.92rem; opacity: 0.88;">
+              L’imbrication de conteneurs hiérarchisés (<code>surface-container-low</code> à
+              <code>highest</code>) remplace les bordures sèches par de la profondeur chromatique.
+            </p>
+          </article>
+
+          <article class="bento-item bento-span-12">
+            <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px;">
+              <div>
+                <span class="pulse-kicker">Générateur de Teinte Mère (Seed Hue)</span>
+                <h3 style="margin: 6px 0 0; font-family: var(--font-flex); font-variation-settings: 'wght' 760, 'wdth' 115; font-size: 1.35rem;">
+                  Recalculer tout le système tonal en direct
+                </h3>
+              </div>
+              <strong id="seed-hue-value" style="font-family: var(--font-mono); font-size: 1.2rem; color: var(--md-sys-color-primary);">
+                14°
+              </strong>
+            </div>
+
+            <div class="hue-strip">
+              <input id="seed-hue-slider" class="hue-slider" type="range" min="0" max="360" value="14" aria-label="Teinte mère Material You" />
+            </div>
+
+            <div class="token-palette-row">
+              <div class="token-swatch" style="background: var(--md-sys-color-primary); color: var(--md-sys-color-on-primary);">
+                <span>Primary</span><strong>onPrimary</strong>
+              </div>
+              <div class="token-swatch" style="background: var(--md-sys-color-primary-container); color: var(--md-sys-color-on-primary-container);">
+                <span>Primary Container</span><strong>onPrimaryContainer</strong>
+              </div>
+              <div class="token-swatch" style="background: var(--md-sys-color-tertiary); color: var(--md-sys-color-on-tertiary);">
+                <span>Tertiary</span><strong>onTertiary</strong>
+              </div>
+              <div class="token-swatch" style="background: var(--md-sys-color-tertiary-container); color: var(--md-sys-color-on-tertiary-container);">
+                <span>Tertiary Container</span><strong>onTertiaryContainer</strong>
+              </div>
+              <div class="token-swatch" style="background: var(--md-sys-color-surface-container-high); color: var(--md-sys-color-on-surface); border: 1px solid var(--md-sys-color-outline-variant);">
+                <span>Surface High</span><strong>onSurface</strong>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- EPILOGUE -->
+      <section class="section container" style="padding-top: 24px;">
+        <div class="epilogue-card" data-reveal>
+          <p class="epilogue-quote">
+            La logique froide range les écrans. L’<em>illogisme expressif</em> réveille ceux qui les touchent.
+          </p>
+          <a href="#top" class="m3-tonal-btn" style="background: var(--md-sys-color-on-primary-container); color: var(--md-sys-color-primary-container);">
+            Remonter au manifeste ↑
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="container site-footer">
+      <span>M3·PARADOXE — Manifeste Material You 3 Expressive</span>
+      <span>Typographie : Fraunces (WONK/SOFT) · Roboto Flex · Bricolage Grotesque · 35 Shapes · Spring Motion</span>
+    </footer>
+  </div>
+
+  <!-- Ordered classic defer scripts work seamlessly on both file:// and http:// -->
+  <script defer src="scripts/physics.js"></script>
+  <script defer src="scripts/shapes.js"></script>
+  <script defer src="scripts/typography.js"></script>
+  <script defer src="scripts/app.js"></script>
+</body>
+</html>
